@@ -6,7 +6,7 @@ import DiningHeader from "../components/DiningHeader";
 import DiningContent from "../components/DiningContent";
 import DiningGallery from "../components/DiningGallery";
 
-import "../styles/diningBrandPage.css"; // ✅ USE SAME CSS AS DINING
+import "../styles/diningBrandPage.css"; // 
 
 const BrandPage = () => {
 

@@ -23,6 +23,11 @@ const timezoneLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1774295
 const scaryLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1774303160/scary_house_o0ilzu.png";
 const kidszoneLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1774303333/kidszone_ybd3ia.png";
 const themanLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1774409129/theman_v8mchq.png";
+const thebodyshopLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1797527517/the-body-shop-seeklogo_a8ymj5.png";
+const hornokpleaseLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1797567894/hornokplease_ri1sjd.png";
+const wowkulfiLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1797568035/wowkulfi_tyjbby.png";
+const wowmomoLogo = "https://res.cloudinary.com/deolohqwq/image/upload/v1774297097/wow_momo_noxobx.jpg";
+
 
 
 // ======================================================
@@ -54,6 +59,7 @@ const nykaa = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667973/nyk
 const forestEssentials = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667967/forest-essentials_ywfzdt.webp";
 const liquidPerfume = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667969/liquid-perfume_oco1gm.webp";
 const theman = "https://res.cloudinary.com/deolohqwq/image/upload/v1774408834/theman_rsufig.webp";
+const thebodyshop = "https://res.cloudinary.com/deolohqwq/image/upload/v1797528220/bodyshop_ruusus.webp";
 
 // ======================================================
 // ENTERTAINMENT
@@ -68,7 +74,7 @@ const scaryImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1774301418/
 // DINING
 // ======================================================
 
-const radhakrishnaImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1774280318/radhakirshna_ciliu2.webp";
+const radhakrishnaImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1797569149/massage_chair_sbrarf.png";
 const yellowCab = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667940/yellowcab_tiiecj.webp";
 const crosswordImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1774280204/crossword_pcnfpy.webp";
 
@@ -80,6 +86,9 @@ const dominosImg = "https://res.cloudinary.com/deolohqwq/image/upload/v177366788
 const pizzahutImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667892/pizzahut_kdt9zi.webp";
 const subwayimg = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667894/subway_n6edff.webp";
 const kfcImg = "https://res.cloudinary.com/deolohqwq/image/upload/v1773667890/kfc_qukhsr.webp";
+const hornokpleaseImg = "";
+const wowkulfiImg = "";
+const wowmomoImg = "";
 
 // ======================================================
 // BASIC MALL INFO
@@ -166,7 +175,21 @@ export const fashionBrands = [
     category: "grooming products",
     description: "Exclusive grooming products.",
     image: theman,
-  }
+  },
+  {
+    name: "The Body Shop",
+    slug: "thebodyshop",
+    category: "grooming products",
+    description: "Exclusive grooming products.",
+    image: thebodyshop,
+  },
+  {
+    name: "Radha Krishna Jewellery",
+    slug: "radhakrishna",
+    category: "Jewellery | First Floor",
+    description: "Explore eligent jewellery collections crafted with timeless beauty and traditional artistry.",
+    image: radhakrishnaImg,
+  },
 ];
 
 
@@ -344,24 +367,24 @@ export const dining = {
 
   radhakrishna: {
     slug: "radhakrishna",
-    title: "Radha Krishna Jewellery",
+    title: "Massage Chair",
     logo: radhakrishnaLogo,
     video: diningVideo,
-    description: "Explore eligent jewellery collections crafted with timeless beauty and traditional artistry.",
+    description: "combine motorized rollers, inflatable airbags, vibration elements, and heating panels controlled by microprocessors to mimic kneading, tapping, rolling, and compression.",
     floor: "First Floor",
     image: radhakrishnaImg,
     features: [
-      "Gold & Diamond Jewellery",
-      "Traditional Designs",
-      "Premium Craftsmanship"
+      "Boost temporary blood flow",
+      "Easing muscle tension",
+      "Vibration motors"
     ],
     gallery: [
-      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281084/3_wblaav.webp" },
-      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281084/4_kyabni.webp" },
-      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281083/1_cjjqll.webp" },
-      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281083/2_x7lcuq.webp" }
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" }
     ]
-  },
+  }
 };
 
 
@@ -460,8 +483,90 @@ export const foodcourt = {
       { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774370403/3p_ytmapj.webp" },
       { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774370403/4p_vdb7y0.webp" }
     ]
-  }
+  },
+   hornokplease: {
+    slug: "hornokplease",
+    title: "Horn Ok Please",
+    logo: hornokpleaseLogo,
+    video: foodcourtVideo,
+    description: "",
+    floor: "Fourth Floor",
+    image: "",
+    features: [
+      "",
+      "",
+      ""
+    ],
 
+    gallery: [
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" }
+    ]
+  },
+   wowmomo: {
+    slug: "wowmomo",
+    title: "WOW MOMO",
+    logo: wowmomoLogo,
+    video: foodcourtVideo,
+    description: "",
+    floor: "Fourth Floor",
+    image: "",
+    features: [
+      "",
+      "",
+      ""
+    ],
+
+    gallery: [
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" }
+    ]
+  },
+   wowkulfi: {
+    slug: "wowkulfi",
+    title: "WOW Kulfi",
+    logo: wowkulfiLogo,
+    video: foodcourtVideo,
+    description: "",
+    floor: "Fourth Floor",
+    image: "",
+    features: [
+      "",
+      "",
+      ""
+    ],
+
+    gallery: [
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" }
+    ]
+  },
+   yellowCab: {
+    slug: "yellowcab",
+    title: "Yellow Cab Cafe ",
+    logo: yellowcabLogo,
+    video: foodcourtVideo,
+    description: "A cozy cafe experience to relax, recharge and enjoy great coffee.",
+    floor: "Ground Floor",
+    image: yellowCab,
+    features: [
+      "Fresh Coffee",
+      "Quick Bites",
+      "Relaxed Cafe Ambience"
+    ],
+    gallery: [
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774282421/4.webp_gv4yoy.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774282422/3.webp_kxq7hd.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774282421/2.webp_tfjdpq.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774282420/1.webp_lmogv1.webp" }
+    ]
+  }
 };
 
 
@@ -647,6 +752,45 @@ export const brandMedia = {
       { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774408517/2m_ihv6cs.webp" },
       { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774408519/3m_g6kow1.webp" },
       { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774408520/4m_snmxdq.webp" }
+    ]
+  },
+  thebodyshop: {
+    slug: "thebodyshop",
+    name: "The Body Shop",
+    logo: thebodyshopLogo,
+    video: shoppingVideo,
+    description: "Body mists for effortless freshness anytime.",
+    floor: "Ground Floor",
+    features: [
+      "Body Mists",
+      "Cruelty Free Products",
+      "100% Vegan"
+    ],
+    media: [
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" },
+      { type: "image", src: "" }
+    ]
+  },
+  radhakrishna: {
+    slug: "radhakrishna",
+    title: "Radha Krishna Jewellery",
+    logo: radhakrishnaLogo,
+    video: shoppingVideo,
+    description: "Explore eligent jewellery collections crafted with timeless beauty and traditional artistry.",
+    floor: "First Floor",
+    image: radhakrishnaImg,
+    features: [
+      "Gold & Diamond Jewellery",
+      "Traditional Designs",
+      "Premium Craftsmanship"
+    ],
+    gallery: [
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281084/3_wblaav.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281084/4_kyabni.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281083/1_cjjqll.webp" },
+      { type: "image", src: "https://res.cloudinary.com/deolohqwq/image/upload/v1774281083/2_x7lcuq.webp" }
     ]
   }
 };
